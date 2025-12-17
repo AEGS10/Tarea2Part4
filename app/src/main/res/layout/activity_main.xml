@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Botón normal -->
+    <Button
+        android:id="@+id/btnRegistrar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registrar"
+        android:drawableStart="@android:drawable/ic_menu_save"
+        android:contentDescription="Botón para registrar usuario" />
+
+    <!-- ToggleButton -->
+    <ToggleButton
+        android:id="@+id/toggleModo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textOn="Modo oscuro ACTIVADO"
+        android:textOff="Modo oscuro DESACTIVADO"
+        android:layout_marginTop="12dp"
+        android:contentDescription="Activar o desactivar modo oscuro" />
+
+    <!-- ImageButton -->
+    <ImageButton
+        android:id="@+id/btnFoto"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_camera"
+        android:layout_marginTop="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Botón para tomar una foto" />
+
+</LinearLayout>
